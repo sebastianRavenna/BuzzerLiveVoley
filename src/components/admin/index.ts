@@ -1,0 +1,15 @@
+export { DashboardTab } from './DashboardTab';
+export { TorneosTab } from './TorneosTab';
+export { ClubesTab } from './ClubesTab';
+export { JugadoresTab } from './JugadoresTab';
+export { PartidosTab } from './PartidosTab';
+export { UsuariosTab } from './UsuariosTab';
+export { ConfiguracionTab } from './ConfiguracionTab';
+export { OficialesTab } from './OficialesTab';
+export { JuecesTab } from './JuecesTab';
+export { CategoriasTab } from './CategoriasTab';
+export { SancionesTab } from './SancionesTab';
+export { GruposTab } from './GruposTab';
+export type { ClubLocal, JugadorLocal, PartidoLocal, UsuarioLocal, CategoriaLocal, JugadorCategoriaLocal } from './types';
+export type { OficialLocal } from './OficialesTab';
+export type { JuezLocal } from './JuecesTab';
